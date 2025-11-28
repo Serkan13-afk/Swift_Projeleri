@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		DB4780EC2E2BC783000ECAEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB4780CD2E2BC781000ECAEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB4780D42E2BC781000ECAEB;
+			remoteInfo = ProjeAdi;
+		};
+		DB4780F62E2BC783000ECAEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB4780CD2E2BC781000ECAEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB4780D42E2BC781000ECAEB;
+			remoteInfo = ProjeAdi;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DB4780D52E2BC781000ECAEB /* ProjeAdi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProjeAdi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB4780EB2E2BC783000ECAEB /* ProjeAdiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProjeAdiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB4780F52E2BC783000ECAEB /* ProjeAdiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProjeAdiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DB4780FD2E2BC783000ECAEB /* Exceptions for "ProjeAdi" folder in "ProjeAdi" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DB4780D42E2BC781000ECAEB /* ProjeAdi */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DB4780D72E2BC781000ECAEB /* ProjeAdi */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DB4780FD2E2BC783000ECAEB /* Exceptions for "ProjeAdi" folder in "ProjeAdi" target */,
+			);
+			path = ProjeAdi;
+			sourceTree = "<group>";
+		};
+		DB4780EE2E2BC783000ECAEB /* ProjeAdiTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ProjeAdiTests;
+			sourceTree = "<group>";
+		};
+		DB4780F82E2BC783000ECAEB /* ProjeAdiUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ProjeAdiUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DB4780D22E2BC781000ECAEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB4780E82E2BC783000ECAEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB4780F22E2BC783000ECAEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DB4780CC2E2BC781000ECAEB = {
+			isa = PBXGroup;
+			children = (
+				DB4780D72E2BC781000ECAEB /* ProjeAdi */,
+				DB4780EE2E2BC783000ECAEB /* ProjeAdiTests */,
+				DB4780F82E2BC783000ECAEB /* ProjeAdiUITests */,
+				DB4780D62E2BC781000ECAEB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DB4780D62E2BC781000ECAEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DB4780D52E2BC781000ECAEB /* ProjeAdi.app */,
+				DB4780EB2E2BC783000ECAEB /* ProjeAdiTests.xctest */,
+				DB4780F52E2BC783000ECAEB /* ProjeAdiUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DB4780D42E2BC781000ECAEB /* ProjeAdi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB4780FE2E2BC783000ECAEB /* Build configuration list for PBXNativeTarget "ProjeAdi" */;
+			buildPhases = (
+				DB4780D12E2BC781000ECAEB /* Sources */,
+				DB4780D22E2BC781000ECAEB /* Frameworks */,
+				DB4780D32E2BC781000ECAEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DB4780D72E2BC781000ECAEB /* ProjeAdi */,
+			);
+			name = ProjeAdi;
+			packageProductDependencies = (
+			);
+			productName = ProjeAdi;
+			productReference = DB4780D52E2BC781000ECAEB /* ProjeAdi.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DB4780EA2E2BC783000ECAEB /* ProjeAdiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB4781032E2BC783000ECAEB /* Build configuration list for PBXNativeTarget "ProjeAdiTests" */;
+			buildPhases = (
+				DB4780E72E2BC783000ECAEB /* Sources */,
+				DB4780E82E2BC783000ECAEB /* Frameworks */,
+				DB4780E92E2BC783000ECAEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB4780ED2E2BC783000ECAEB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DB4780EE2E2BC783000ECAEB /* ProjeAdiTests */,
+			);
+			name = ProjeAdiTests;
+			packageProductDependencies = (
+			);
+			productName = ProjeAdiTests;
+			productReference = DB4780EB2E2BC783000ECAEB /* ProjeAdiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DB4780F42E2BC783000ECAEB /* ProjeAdiUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB4781062E2BC783000ECAEB /* Build configuration list for PBXNativeTarget "ProjeAdiUITests" */;
+			buildPhases = (
+				DB4780F12E2BC783000ECAEB /* Sources */,
+				DB4780F22E2BC783000ECAEB /* Frameworks */,
+				DB4780F32E2BC783000ECAEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB4780F72E2BC783000ECAEB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DB4780F82E2BC783000ECAEB /* ProjeAdiUITests */,
+			);
+			name = ProjeAdiUITests;
+			packageProductDependencies = (
+			);
+			productName = ProjeAdiUITests;
+			productReference = DB4780F52E2BC783000ECAEB /* ProjeAdiUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DB4780CD2E2BC781000ECAEB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					DB4780D42E2BC781000ECAEB = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					DB4780EA2E2BC783000ECAEB = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = DB4780D42E2BC781000ECAEB;
+					};
+					DB4780F42E2BC783000ECAEB = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = DB4780D42E2BC781000ECAEB;
+					};
+				};
+			};
+			buildConfigurationList = DB4780D02E2BC781000ECAEB /* Build configuration list for PBXProject "ProjeAdi" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DB4780CC2E2BC781000ECAEB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DB4780D62E2BC781000ECAEB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DB4780D42E2BC781000ECAEB /* ProjeAdi */,
+				DB4780EA2E2BC783000ECAEB /* ProjeAdiTests */,
+				DB4780F42E2BC783000ECAEB /* ProjeAdiUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DB4780D32E2BC781000ECAEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB4780E92E2BC783000ECAEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB4780F32E2BC783000ECAEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DB4780D12E2BC781000ECAEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB4780E72E2BC783000ECAEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB4780F12E2BC783000ECAEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DB4780ED2E2BC783000ECAEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB4780D42E2BC781000ECAEB /* ProjeAdi */;
+			targetProxy = DB4780EC2E2BC783000ECAEB /* PBXContainerItemProxy */;
+		};
+		DB4780F72E2BC783000ECAEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB4780D42E2BC781000ECAEB /* ProjeAdi */;
+			targetProxy = DB4780F62E2BC783000ECAEB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DB4780FF2E2BC783000ECAEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ProjeAdi/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.serkantopbasi.MyApplication.ProjeAdi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DB4781002E2BC783000ECAEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ProjeAdi/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.serkantopbasi.MyApplication.ProjeAdi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DB4781012E2BC783000ECAEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DB4781022E2BC783000ECAEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DB4781042E2BC783000ECAEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.serkantopbasi.MyApplication.ProjeAdiTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProjeAdi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ProjeAdi";
+			};
+			name = Debug;
+		};
+		DB4781052E2BC783000ECAEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.serkantopbasi.MyApplication.ProjeAdiTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProjeAdi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ProjeAdi";
+			};
+			name = Release;
+		};
+		DB4781072E2BC783000ECAEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.serkantopbasi.MyApplication.ProjeAdiUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ProjeAdi;
+			};
+			name = Debug;
+		};
+		DB4781082E2BC783000ECAEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.serkantopbasi.MyApplication.ProjeAdiUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ProjeAdi;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DB4780D02E2BC781000ECAEB /* Build configuration list for PBXProject "ProjeAdi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB4781012E2BC783000ECAEB /* Debug */,
+				DB4781022E2BC783000ECAEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB4780FE2E2BC783000ECAEB /* Build configuration list for PBXNativeTarget "ProjeAdi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB4780FF2E2BC783000ECAEB /* Debug */,
+				DB4781002E2BC783000ECAEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB4781032E2BC783000ECAEB /* Build configuration list for PBXNativeTarget "ProjeAdiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB4781042E2BC783000ECAEB /* Debug */,
+				DB4781052E2BC783000ECAEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB4781062E2BC783000ECAEB /* Build configuration list for PBXNativeTarget "ProjeAdiUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB4781072E2BC783000ECAEB /* Debug */,
+				DB4781082E2BC783000ECAEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DB4780CD2E2BC781000ECAEB /* Project object */;
+}
